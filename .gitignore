@@ -1,0 +1,11 @@
+
+/output_figures/*
+/npy/*
+/model_weights/*
+/figures/*
+
+/ChangeBWImgColour.py
+/tmp_5000.py
+/testing_circl.py
+/.idea/
+/npy.tar.gz
